@@ -1,0 +1,23 @@
+Analysis {'isolation_forest': 0.926, 'hist_gradient_boosting': 0.962, 'hybrid_if_hgb': 0.962, 'max(IF, HGB)': 0.965}
+Backdoor {'isolation_forest': 0.952, 'hist_gradient_boosting': 1.0, 'hybrid_if_hgb': 1.0, 'max(IF, HGB)': 1.0}
+DoS {'isolation_forest': 0.953, 'hist_gradient_boosting': 0.998, 'hybrid_if_hgb': 0.998, 'max(IF, HGB)': 1.0}
+Exploits {'isolation_forest': 0.912, 'hist_gradient_boosting': 0.984, 'hybrid_if_hgb': 0.984, 'max(IF, HGB)': 0.99}
+Fuzzers {'isolation_forest': 0.527, 'hist_gradient_boosting': 0.432, 'hybrid_if_hgb': 0.431, 'max(IF, HGB)': 0.693}
+Generic {'isolation_forest': 0.997, 'hist_gradient_boosting': 1.0, 'hybrid_if_hgb': 1.0, 'max(IF, HGB)': 1.0}
+Reconnaissance {'isolation_forest': 0.605, 'hist_gradient_boosting': 0.997, 'hybrid_if_hgb': 0.997, 'max(IF, HGB)': 0.998}
+Shellcode {'isolation_forest': 0.532, 'hist_gradient_boosting': 0.984, 'hybrid_if_hgb': 0.984, 'max(IF, HGB)': 0.995}
+Worms {'isolation_forest': 0.909, 'hist_gradient_boosting': 1.0, 'hybrid_if_hgb': 1.0, 'max(IF, HGB)': 1.0}
+model           hist_gradient_boosting  ...  max(IF, HGB)
+held_out                                ...              
+Analysis                         0.962  ...         0.965
+Backdoor                         1.000  ...         1.000
+DoS                              0.998  ...         1.000
+Exploits                         0.984  ...         0.990
+Fuzzers                          0.432  ...         0.693
+Generic                          1.000  ...         1.000
+Reconnaissance                   0.997  ...         0.998
+Shellcode                        0.984  ...         0.995
+Worms                            1.000  ...         1.000
+
+[9 rows x 4 columns]
+weighted mean recall (flag): {'hist_gradient_boosting': 0.919, 'hybrid_if_hgb': 0.919, 'isolation_forest': 0.873, 'max(IF, HGB)': 0.956}

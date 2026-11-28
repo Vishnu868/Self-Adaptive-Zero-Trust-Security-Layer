@@ -1,5 +1,11 @@
-pandas>=2.0
-numpy>=1.24
-scikit-learn>=1.3
-matplotlib>=3.7
-seaborn>=0.13
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.5
+scipy>=1.11
+joblib>=1.3
+matplotlib>=3.8
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
+pytest>=8.0
+reportlab>=4.0      # only for scripts/build_guide.py (PDF guide)
