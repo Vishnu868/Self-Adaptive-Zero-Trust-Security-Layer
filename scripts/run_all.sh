@@ -12,3 +12,4 @@ python scripts/zero_day_eval.py    | tee results/logs/zero_day_eval.log
 python scripts/demo_service.py     > results/logs/demo_service.log
 python scripts/make_figures.py
 python -m pytest -q
+python scripts/build_guide.py

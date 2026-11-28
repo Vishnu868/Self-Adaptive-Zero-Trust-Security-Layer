@@ -5,7 +5,7 @@
 > *"Never trust, always verify."* Every flow gets a fresh trust evaluation.
 
 This repository is a **complete, from-scratch rebuild** of the project, run end-to-end on the real
-**UNSW-NB15** benchmark (CPU only, about 4 minutes in total). All numbers below come from `results/` and are
+**UNSW-NB15** benchmark (CPU only, about 4 minutes in total; Python 3.13, scikit-learn 1.9). All numbers below come from `results/` and are
 reproducible with `bash scripts/run_all.sh`.
 📄 Full report: [`REPORT.md`](REPORT.md) · 📘 Long guide (simple + technical explanations, code walkthrough, viva Q&A): [`docs/Project_Guide.pdf`](docs/Project_Guide.pdf)
 
@@ -204,7 +204,7 @@ Example decision record (a real line from the demo's audit log; benign flow, ent
 ├── config/policies.json          # thresholds, actions, trust + adaptive parameters
 ├── src/zerotrust/                # the library (data, features, models, risk, policy, engine, service, simulate, metrics)
 ├── scripts/                      # download, train/evaluate, simulate, latency, zero-day, demo, figures, PDF guide, run_all.sh
-├── models/                       # trained risk models (joblib, ~11 MB each)
+├── models/                       # trained risk models (joblib, ~14–15 MB each)
 ├── results/                      # metrics.json, CSV tables, per-flow test risk scores, simulation timelines, logs
 │   └── figures/                  # all figures used in README / REPORT / guide
 ├── tests/                        # pytest suite (synthetic sanity data + checks on real artefacts)
