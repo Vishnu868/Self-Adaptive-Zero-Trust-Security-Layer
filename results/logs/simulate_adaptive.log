@@ -1,0 +1,52 @@
+[isolation_forest | seed 0 | static (per-flow, original)] malicious allowed 0.1798  benign friction 0.3789  denied 0.1509  TTD 4.293123623645897
+[isolation_forest | seed 0 | trust only] malicious allowed 0.0036  benign friction 0.3385  denied 0.0818  TTD 4.293123623645897
+[isolation_forest | seed 0 | adaptive thresholds only] malicious allowed 0.1629  benign friction 0.4036  denied 0.1640  TTD 4.293123623645897
+[isolation_forest | seed 0 | full self-adaptive (trust + adaptive)] malicious allowed 0.0048  benign friction 0.3653  denied 0.0918  TTD 4.393592750282096
+[isolation_forest | seed 1 | static (per-flow, original)] malicious allowed 0.1871  benign friction 0.3739  denied 0.1461  TTD 3.2140895486663794
+[isolation_forest | seed 1 | trust only] malicious allowed 0.0060  benign friction 0.3337  denied 0.0797  TTD 3.5860567519880533
+[isolation_forest | seed 1 | adaptive thresholds only] malicious allowed 0.1733  benign friction 0.3973  denied 0.1579  TTD 3.2140895486663794
+[isolation_forest | seed 1 | full self-adaptive (trust + adaptive)] malicious allowed 0.0025  benign friction 0.3577  denied 0.0872  TTD 3.2140895486663794
+[isolation_forest | seed 2 | static (per-flow, original)] malicious allowed 0.1921  benign friction 0.3743  denied 0.1458  TTD 4.636185002661989
+[isolation_forest | seed 2 | trust only] malicious allowed 0.0050  benign friction 0.3323  denied 0.0772  TTD 5.241882161147032
+[isolation_forest | seed 2 | adaptive thresholds only] malicious allowed 0.1752  benign friction 0.3982  denied 0.1558  TTD 3.68537037470594
+[isolation_forest | seed 2 | full self-adaptive (trust + adaptive)] malicious allowed 0.0040  benign friction 0.3584  denied 0.0856  TTD 4.636185002661989
+[isolation_forest | seed 3 | static (per-flow, original)] malicious allowed 0.1876  benign friction 0.3756  denied 0.1477  TTD 3.340498682960714
+[isolation_forest | seed 3 | trust only] malicious allowed 0.0071  benign friction 0.3356  denied 0.0798  TTD 3.632189825546078
+[isolation_forest | seed 3 | adaptive thresholds only] malicious allowed 0.1707  benign friction 0.3972  denied 0.1576  TTD 3.340498682960714
+[isolation_forest | seed 3 | full self-adaptive (trust + adaptive)] malicious allowed 0.0032  benign friction 0.3575  denied 0.0886  TTD 3.632189825546078
+[isolation_forest | seed 4 | static (per-flow, original)] malicious allowed 0.1737  benign friction 0.3760  denied 0.1475  TTD 3.1806282642584165
+[isolation_forest | seed 4 | trust only] malicious allowed 0.0032  benign friction 0.3352  denied 0.0806  TTD 3.4984972099164224
+[isolation_forest | seed 4 | adaptive thresholds only] malicious allowed 0.1594  benign friction 0.4001  denied 0.1596  TTD 3.1806282642584165
+[isolation_forest | seed 4 | full self-adaptive (trust + adaptive)] malicious allowed 0.0037  benign friction 0.3589  denied 0.0890  TTD 3.9298426790086296
+[hybrid_if_hgb | seed 0 | static (per-flow, original)] malicious allowed 0.0146  benign friction 0.2765  denied 0.1327  TTD 3.8815816817992754
+[hybrid_if_hgb | seed 0 | trust only] malicious allowed 0.0002  benign friction 0.2367  denied 0.0595  TTD 3.8815816817992754
+[hybrid_if_hgb | seed 0 | adaptive thresholds only] malicious allowed 0.0122  benign friction 0.2969  denied 0.1474  TTD 3.8815816817992754
+[hybrid_if_hgb | seed 0 | full self-adaptive (trust + adaptive)] malicious allowed 0.0001  benign friction 0.2634  denied 0.0761  TTD 3.8815816817992754
+[hybrid_if_hgb | seed 1 | static (per-flow, original)] malicious allowed 0.0173  benign friction 0.2789  denied 0.1336  TTD 3.2140895486663794
+[hybrid_if_hgb | seed 1 | trust only] malicious allowed 0.0003  benign friction 0.2359  denied 0.0615  TTD 3.2140895486663794
+[hybrid_if_hgb | seed 1 | adaptive thresholds only] malicious allowed 0.0150  benign friction 0.2956  denied 0.1454  TTD 3.2140895486663794
+[hybrid_if_hgb | seed 1 | full self-adaptive (trust + adaptive)] malicious allowed 0.0001  benign friction 0.2600  denied 0.0752  TTD 3.2140895486663794
+[hybrid_if_hgb | seed 2 | static (per-flow, original)] malicious allowed 0.0176  benign friction 0.2765  denied 0.1338  TTD 3.474634352414114
+[hybrid_if_hgb | seed 2 | trust only] malicious allowed 0.0002  benign friction 0.2356  denied 0.0602  TTD 3.474634352414114
+[hybrid_if_hgb | seed 2 | adaptive thresholds only] malicious allowed 0.0130  benign friction 0.2964  denied 0.1477  TTD 3.474634352414114
+[hybrid_if_hgb | seed 2 | full self-adaptive (trust + adaptive)] malicious allowed 0.0001  benign friction 0.2633  denied 0.0769  TTD 3.474634352414114
+[hybrid_if_hgb | seed 3 | static (per-flow, original)] malicious allowed 0.0165  benign friction 0.2736  denied 0.1303  TTD 2.9991413269040095
+[hybrid_if_hgb | seed 3 | trust only] malicious allowed 0.0005  benign friction 0.2310  denied 0.0594  TTD 2.9991413269040095
+[hybrid_if_hgb | seed 3 | adaptive thresholds only] malicious allowed 0.0136  benign friction 0.2921  denied 0.1430  TTD 2.9991413269040095
+[hybrid_if_hgb | seed 3 | full self-adaptive (trust + adaptive)] malicious allowed 0.0002  benign friction 0.2568  denied 0.0749  TTD 2.9991413269040095
+[hybrid_if_hgb | seed 4 | static (per-flow, original)] malicious allowed 0.0153  benign friction 0.2749  denied 0.1330  TTD 2.412181498793416
+[hybrid_if_hgb | seed 4 | trust only] malicious allowed 0.0003  benign friction 0.2357  denied 0.0591  TTD 2.8932309924192623
+[hybrid_if_hgb | seed 4 | adaptive thresholds only] malicious allowed 0.0129  benign friction 0.2950  denied 0.1461  TTD 2.412181498793416
+[hybrid_if_hgb | seed 4 | full self-adaptive (trust + adaptive)] malicious allowed 0.0002  benign friction 0.2614  denied 0.0756  TTD 2.8932309924192623
+                                                        malicious_allowed_rate_mean  ...  median_time_to_first_denial_s_mean
+model            variant                                                             ...                                    
+isolation_forest static (per-flow, original)                                 0.1841  ...                              3.7329
+                 trust only                                                  0.0050  ...                              4.0503
+                 adaptive thresholds only                                    0.1683  ...                              3.5427
+                 full self-adaptive (trust + adaptive)                       0.0036  ...                              3.9612
+hybrid_if_hgb    static (per-flow, original)                                 0.0163  ...                              3.1963
+                 trust only                                                  0.0003  ...                              3.2925
+                 adaptive thresholds only                                    0.0133  ...                              3.1963
+                 full self-adaptive (trust + adaptive)                       0.0001  ...                              3.2925
+
+[8 rows x 4 columns]
